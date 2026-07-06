@@ -102,7 +102,7 @@ public class ConsoleWindow : GameScreen
 
         music = GameSounds.GetSfx("music").CreateInstance();
         music.IsLooped = true;
-        music.Volume = 0.0f; // 0.62
+        music.Volume = 0.62f;
 
         currentState = GameState.PressToStart;
     }
