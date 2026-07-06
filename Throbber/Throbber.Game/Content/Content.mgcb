@@ -1,0 +1,100 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:Windows
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+
+#---------------------------------- Content ---------------------------------#
+
+#begin click.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:click.wav
+
+#begin crank.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:crank.wav
+
+#begin cursor_spritesheet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:cursor_spritesheet.png
+
+#begin fail.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:fail.wav
+
+#begin font.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:font.png
+
+#begin gameover.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:gameover.wav
+
+#begin moon_spritesheet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:moon_spritesheet.png
+
+#begin music.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:music.wav
+
+#begin network_spritesheet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:network_spritesheet.png
+
+#begin next_day.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:next_day.wav
+
+#begin release.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:release.wav
+
+#begin screen_spritesheet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:screen_spritesheet.png
+
+#begin smiley_spritesheet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:smiley_spritesheet.png
+
+#begin spawn_window.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:spawn_window.wav
+
+#begin success.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:success.wav
+
+#begin sun_spritesheet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:sun_spritesheet.png
+
+#begin throbber_spritesheet.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:throbber_spritesheet.png
+

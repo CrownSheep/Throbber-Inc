@@ -1,0 +1,92 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <EnableDefaultItems>false</EnableDefaultItems>
+        <TargetFramework>net8.0</TargetFramework>
+        <IsTrimmable Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsTrimmable>
+        <ProjectGuid>2DEAB24C-025D-4595-9B21-C8D0EB377501</ProjectGuid>
+        <OutputType>Library</OutputType>
+        <RootNamespace>Throbber</RootNamespace>
+        <AssemblyName>QueryTestGame</AssemblyName>
+        <DefineConstants>$(DefineConstants);</DefineConstants>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="KNI.Extended" Version="6.0.0" />
+        <PackageReference Include="KNI.Extended.Content.Pipeline" Version="6.0.0" />
+        <PackageReference Include="Microsoft.JSInterop" Version="8.0.17" />
+        <PackageReference Include="nkast.Wasm.Audio" Version="8.0.11" />
+        <PackageReference Include="nkast.Wasm.Dom" Version="8.0.11" />
+        <PackageReference Include="nkast.Xna.Framework" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.Content" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.Graphics" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.Audio" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.Media" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.Input" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.Game" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.Devices" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.Storage" Version="4.2.9001" />
+        <PackageReference Include="nkast.Xna.Framework.XR" Version="4.2.9001" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Compile Include="BannerState.cs" />
+        <Compile Include="Entities\IGameEntity.cs" />
+        <Compile Include="Entities\Managers\EntityManager.cs" />
+        <Compile Include="Entities\Throbber.cs" />
+        <Compile Include="Ext\SpriteBatchExt.cs" />
+        <Compile Include="GameSounds.cs" />
+        <Compile Include="GameState.cs" />
+        <Compile Include="Graphics\AnimatedSprite.cs" />
+        <Compile Include="Graphics\Sprite.cs" />
+        <Compile Include="Graphics\SpriteAnimationFrame.cs" />
+        <Compile Include="TextParticle.cs" />
+        <Compile Include="ThrobberGame.cs" />
+        <Compile Include="Util\Input\Keyboard\KeyboardManager.cs" />
+        <Compile Include="Util\Input\Keyboard\MultiKey.cs" />
+        <Compile Include="Util\Input\Pointer\Mouse\MouseManager.cs" />
+        <Compile Include="Util\Input\Pointer\PointerAction.cs" />
+        <Compile Include="Util\Input\Pointer\PointerState.cs" />
+        <Compile Include="Util\Input\Pointer\ScrollDirection.cs" />
+        <Compile Include="Util\Input\Pointer\Touch\TouchManager.cs" />
+        <Compile Include="Util\Timer.cs" />
+        <Compile Include="WindowData\NetworkStatus.cs" />
+        <Compile Include="WindowData\Mood.cs" />
+        <Compile Include="WindowData\WindowStats.cs" />
+        <Compile Include="Windows\ConsoleWindow.cs" />
+        <Compile Include="Windows\Window.cs" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Content Include="Content\bin\DesktopGL\throbber_spritesheet.xnb" />
+      <Content Include="Content\bin\Windows\throbber_spritesheet.xnb" />
+      <Content Include="Content\click.wav" />
+      <Content Include="Content\crank.wav" />
+      <Content Include="Content\cursor_spritesheet.png" />
+      <Content Include="Content\fail.wav" />
+      <Content Include="Content\gameover.wav" />
+      <Content Include="Content\next_day.wav" />
+      <Content Include="Content\music.wav" />
+      <Content Include="Content\font.fnt">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+      <Content Include="Content\font.png">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+      <Content Include="Content\network_spritesheet.png" />
+      <Content Include="Content\obj\BlazorGL\ThrobberContent.kniContent" />
+      <Content Include="Content\obj\BlazorGL\ThrobberContent\throbber_spritesheet.kniContent" />
+      <Content Include="Content\obj\DesktopGL\ThrobberContent.kniContent" />
+      <Content Include="Content\obj\DesktopGL\ThrobberContent\throbber_spritesheet.kniContent" />
+      <Content Include="Content\obj\Windows\ThrobberContent.kniContent" />
+      <Content Include="Content\obj\Windows\ThrobberContent\throbber_spritesheet.kniContent" />
+      <Content Include="Content\Content.mgcb" />
+      <Content Include="Content\release.wav" />
+      <Content Include="Content\screen_spritesheet.png" />
+      <Content Include="Content\smiley_spritesheet.png" />
+      <Content Include="Content\spawn_window.wav" />
+      <Content Include="Content\success.wav" />
+      <Content Include="Content\throbber_spritesheet.png" />
+    </ItemGroup>
+
+</Project>

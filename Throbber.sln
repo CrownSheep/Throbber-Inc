@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Throbber.Web", "Throbber\Throbber.Web\Throbber.Web.csproj", "{D005DC18-F61B-4C85-8FCB-B425257EFF80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Throbber.Game", "Throbber\Throbber.Game\Throbber.Game.csproj", "{2DEAB24C-025D-4595-9B21-C8D0EB377501}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Throbber.Desktop", "Throbber\Throbber.Desktop\Throbber.Desktop.csproj", "{4AC19B38-56E7-4902-8479-13B92EFB01B3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D005DC18-F61B-4C85-8FCB-B425257EFF80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D005DC18-F61B-4C85-8FCB-B425257EFF80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D005DC18-F61B-4C85-8FCB-B425257EFF80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D005DC18-F61B-4C85-8FCB-B425257EFF80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DEAB24C-025D-4595-9B21-C8D0EB377501}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DEAB24C-025D-4595-9B21-C8D0EB377501}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DEAB24C-025D-4595-9B21-C8D0EB377501}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DEAB24C-025D-4595-9B21-C8D0EB377501}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AC19B38-56E7-4902-8479-13B92EFB01B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AC19B38-56E7-4902-8479-13B92EFB01B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AC19B38-56E7-4902-8479-13B92EFB01B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AC19B38-56E7-4902-8479-13B92EFB01B3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
